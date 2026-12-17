@@ -1,6 +1,6 @@
 import os
 
-LINE = "The last cookie was going stale out of loneliness, so I gave it a warm home with the others."
+LINE = "The last cookie asked me to eat it before it went stale and wasted, so really I saved Christmas."
 
 
 def main():
